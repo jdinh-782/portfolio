@@ -18,8 +18,65 @@ export interface Stop {
 // cities get their own. List stops oldest first; the page shows them newest first.
 export const stops: Stop[] = [
   {
+    id: "tokyo",
+    city: "Tokyo, Japan",
+    lat: 35.68,
+    lng: 139.69,
+    entries: [],
+  },
+  {
+    id: "seoul",
+    city: "Seoul, South Korea",
+    lat: 37.57,
+    lng: 126.98,
+    entries: [],
+  },
+  {
+    id: "taipei",
+    city: "Taipei, Taiwan",
+    lat: 25.04,
+    lng: 121.56,
+    entries: [],
+  },
+  {
+    id: "da-nang",
+    city: "Da Nang, Vietnam",
+    lat: 16.07,
+    lng: 108.21,
+    entries: [],
+  },
+  {
+    id: "ho-chi-minh-city",
+    city: "Ho Chi Minh City, Vietnam",
+    lat: 10.82,
+    lng: 106.63,
+    entries: [],
+  },
+  {
+    id: "seattle",
+    city: "Seattle, Washington",
+    lat: 47.60,
+    lng: -122.33,
+    entries: [],
+  },
+  {
+    id: "atlanta",
+    city: "Atlanta, Georgia",
+    lat: 33.75,
+    lng: -84.39,
+    entries: [
+      {
+        title: "M.S. Computer Science",
+        organization: "Georgia Institute of Technology",
+        href: "https://www.gatech.edu/",
+        dates: "August 2024 - December 2027",
+        description: "Specialization in Human-Computer Interaction with a focus in modern artificial intelligence.",
+      },
+    ],
+  },
+  {
     id: "jersey-city",
-    city: "Jersey City",
+    city: "Jersey City, New Jersey",
     lat: 40.72,
     lng: -74.04,
     entries: [
@@ -34,23 +91,22 @@ export const stops: Stop[] = [
     ],
   },
   {
-    id: "atlanta",
-    city: "Atlanta",
-    lat: 33.75,
-    lng: -84.39,
-    entries: [
-      {
-        title: "M.S. Computer Science",
-        organization: "Georgia Institute of Technology",
-        href: "https://www.gatech.edu/",
-        dates: "August 2024 - December 2027",
-        description: "Specialization in Human-Computer Interaction with a focus in modern artificial intelligence.",
-      },
-    ],
+    id: "new-york",
+    city: "New York, New York",
+    lat: 40.71,
+    lng: -74.00,
+    entries: [],
+  },
+  {
+    id: "san-diego",
+    city: "San Diego, California",
+    lat: 32.71,
+    lng: -117.16,
+    entries: [],
   },
   {
     id: "irvine",
-    city: "Irvine",
+    city: "Irvine, California",
     lat: 33.68,
     lng: -117.83,
     entries: [
@@ -61,11 +117,18 @@ export const stops: Stop[] = [
         dates: "August 2021 - June 2023",
         description: "Specialization in Intelligent Systems with an emphasis in data science and engineering.",
       },
+      {
+        title: "Student Course Programmer",
+        organization: "UCI Disability Services Center",
+        href: "https://dsc.uci.edu/",
+        dates: "January 2022 - April 2022",
+        description: "I helped students plan their courses and map out career paths in computer science. I also ran structured tutoring sessions, working with each student to find their strengths and the topics that needed more practice.",
+      },
     ],
   },
   {
     id: "los-angeles",
-    city: "Los Angeles",
+    city: "Los Angeles, California",
     lat: 34.05,
     lng: -118.24,
     entries: [
